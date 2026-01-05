@@ -168,6 +168,17 @@ body{
         /* background-color: yellow; */
         gap: 3rem;
         display: flex;
+        position: relative;
+
+        .pho{
+                width: 500.9999925381778px;
+                height: 994.9999829713004px;
+                position: absolute;
+                top: 100.52px;
+                left: -550.39px;
+                border-radius: 272px;
+                
+        }
 
         .k{
             width: 45%;
